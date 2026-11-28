@@ -11,7 +11,7 @@
       "committerEpoch": 1785060000,
       "committerName": "Daniel Braniewski",
       "committerOffset": "+0200",
-      "messageSha256": "fd29b020ebb98ab8e3b4d52f3ed0a2c612bd57f493a9a401fc7671c411662636",
+      "messageSha256": "fca9e05b4b74df1f54a1c3209eaaa3be73a5c7467538982103815dc10a88f027",
       "subject": "Release 1.0.0",
       "tag": "v1.0.0"
     },
@@ -24,7 +24,7 @@
       "committerEpoch": 1785671700,
       "committerName": "Daniel Braniewski",
       "committerOffset": "+0200",
-      "messageSha256": "31a545aee06aecd224c47e6c6ce972dfcf193d629346a81e8f9fc19336aadb86",
+      "messageSha256": "40f1c76567c442491d867f0a999e55d82cf4622a8c5f0df1a347dcde7d3e6d63",
       "subject": "Release 1.0.1",
       "tag": "v1.0.1"
     },
@@ -37,7 +37,7 @@
       "committerEpoch": 1785701400,
       "committerName": "Daniel Braniewski",
       "committerOffset": "+0200",
-      "messageSha256": "d3a4647558d4ec443b160b911ef72089058af3be96a39136c8c3ad9021cac9f1",
+      "messageSha256": "1ee9a1109f3037634e84b757f79d1e84b010d782fdfe57c5662878a7f0e992f9",
       "subject": "Release 1.0.2",
       "tag": "v1.0.2"
     },
@@ -50,7 +50,7 @@
       "committerEpoch": 1785708960,
       "committerName": "Daniel Braniewski",
       "committerOffset": "+0200",
-      "messageSha256": "9b594ca8b209d0460affff9c39dfbb3227b8146af74022b31fa6d82f7dfecc37",
+      "messageSha256": "1b9d1aac608b9ef42b6444397825914704527e201fb08ec2e524f4c561673bd3",
       "subject": "Release 1.0.3",
       "tag": "v1.0.3"
     },
@@ -63,7 +63,7 @@
       "committerEpoch": 1785773160,
       "committerName": "Daniel Braniewski",
       "committerOffset": "+0200",
-      "messageSha256": "8a10afe4abe73745638e15da19d828eeaa33d3a362a546e20fc22167bf8d8aa9",
+      "messageSha256": "fc0d4c6900287b49aff6298678831abec8aea221b019b88852a1e9a7851c4112",
       "subject": "Release 1.0.4",
       "tag": "v1.0.4"
     },
@@ -76,7 +76,7 @@
       "committerEpoch": 1789508520,
       "committerName": "Daniel Braniewski",
       "committerOffset": "+0200",
-      "messageSha256": "493a2f3b6e14440241bae7c8b0b5ff75ea607b9ca88829952803ada10a4e49e0",
+      "messageSha256": "3d2856a344dde42f0bb788fcf25c7b0e1affbdc8fadb1814bcd01e55ad9aa32b",
       "subject": "Release 1.0.5: harden runtime packaging",
       "tag": "v1.0.5"
     },
